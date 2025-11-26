@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PromptVault Side Panel",
+  "version": "1.0",
+  "permissions": ["sidePanel"],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open PromptVault"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
